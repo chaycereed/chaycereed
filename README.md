@@ -40,6 +40,7 @@ My research centers on computational causal inference for health services, polic
   <img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=6e7681"/>
   <img src="https://img.shields.io/badge/SAS-21262d?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzZlNzY4MSIgZD0iTTMgM2gydjE2aDE2djJIM3ptNCAxMGgzdjVIN3ptNS00aDN2OWgtM3ptNS01aDN2MTRoLTN6Ii8+PC9zdmc+Cg%3D%3D"/>
   <img src="https://img.shields.io/badge/SQL-21262d?style=flat-square&logo=postgresql&logoColor=6e7681"/>
+  <img src="https://img.shields.io/badge/Bash-21262d?style=flat-square&logo=gnubash&logoColor=6e7681"/>
 </p>
 
 ---
@@ -122,19 +123,6 @@ My research centers on computational causal inference for health services, polic
 ### R Packages
 
 <details>
-<summary><b>wmap</b> &mdash; Causal Inference Across Multiple Studies &nbsp;<code>R</code></summary>
-<br>
-
-| | |
-|---|---|
-| **Description** | Causal inference across multiple heterogeneous observational studies: FLEXOR balancing weights, ranger-based propensity pipeline with cross-fitting, parallel bootstrap inference |
-| **API** | `balancing_weights()` · `causal_estimate()` |
-| **CRAN** | https://cran.r-project.org/web/packages/WMAP/index.html |
-| **Status** | Complete · accompanying paper accepted at The R Journal |
-
-</details>
-
-<details>
 <summary><b>translateweights</b> &mdash; Transfer Learning Across Populations &nbsp;<code>R</code></summary>
 <br>
 
@@ -144,6 +132,19 @@ My research centers on computational causal inference for health services, polic
 | **API** | `translate()` · `translate_weights()` · `translate_estimate()` |
 | **CRAN** | In Progress |
 | **Status** | Preparing for CRAN submission · accompanying paper in progress |
+
+</details>
+
+<details>
+<summary><b>wmap</b> &mdash; Causal Inference Across Multiple Studies &nbsp;<code>R</code></summary>
+<br>
+
+| | |
+|---|---|
+| **Description** | Causal inference across multiple heterogeneous observational studies: FLEXOR balancing weights, ranger-based propensity pipeline with cross-fitting, parallel bootstrap inference |
+| **API** | `balancing_weights()` · `causal_estimate()` |
+| **CRAN** | https://cran.r-project.org/web/packages/WMAP/index.html |
+| **Status** | Complete · accompanying paper accepted at The R Journal |
 
 </details>
 

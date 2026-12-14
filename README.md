@@ -61,7 +61,7 @@ My research centers on computational causal inference for health services, polic
 
 
 <details>
-<summary><b>medicaid-map.com</b> &mdash; Interactive Visualization of Medicaid Expansion Effects &nbsp;<code>web</code></summary>
+<summary><b>medicaid-map.com</b> &mdash; Interactive Visualization of Medicaid Expansion Effects &nbsp;<code>Web</code></summary>
 <br>
   
 | | |
@@ -72,7 +72,7 @@ My research centers on computational causal inference for health services, polic
  
 </details>
 <details>
-<summary><b>causal-methods.com</b> &mdash; Code-First Reference for Causal Inference and Causal ML &nbsp;<code>web</code></summary>
+<summary><b>causal-methods.com</b> &mdash; Code-First Reference for Causal Inference and Causal ML &nbsp;<code>Web</code></summary>
 <br>
   
 | | |
@@ -84,7 +84,7 @@ My research centers on computational causal inference for health services, polic
 </details>
 
 <details>
-<summary><b>causal-scholar.com</b> &mdash; Causal Inference Literature Map for Health Services &amp; Policy Research &nbsp;<code>web</code></summary>
+<summary><b>causal-scholar.com</b> &mdash; Causal Inference Literature Map for Health Services &amp; Policy Research &nbsp;<code>Web</code></summary>
 <br>
 
 | | |
@@ -96,7 +96,7 @@ My research centers on computational causal inference for health services, polic
 </details>
 
 <details>
-<summary><b>dag-studio.com</b> &mdash; Interactive DAG Construction and Analysis &nbsp;<code>web</code></summary>
+<summary><b>dag-studio.com</b> &mdash; Interactive DAG Construction and Analysis &nbsp;<code>Web</code></summary>
 <br>
   
 | | |
@@ -107,7 +107,7 @@ My research centers on computational causal inference for health services, polic
  
 </details>
 <details>
-<summary><b>annualhealthreview.com</b> &mdash; U.S. Population Health Metrics &nbsp;<code>web</code></summary>
+<summary><b>annualhealthreview.com</b> &mdash; U.S. Population Health Metrics &nbsp;<code>Web</code></summary>
 <br>
   
 | | |
@@ -191,7 +191,7 @@ My research centers on computational causal inference for health services, polic
 ### Python Tools
 
 <details>
-<summary><b>researchkit</b> &mdash; Reproducible Research Project Scaffolding &nbsp;<code>cli</code></summary>
+<summary><b>researchkit</b> &mdash; Reproducible Research Project Scaffolding &nbsp;<code>Python</code></summary>
 <br>
 
 | | |
@@ -204,7 +204,7 @@ My research centers on computational causal inference for health services, polic
 </details>
 
 <details>
-<summary><b>metascholar</b> &mdash; Automated Literature Retrieval and Reporting &nbsp;<code>cli</code></summary>
+<summary><b>metascholar</b> &mdash; Automated Literature Retrieval and Reporting &nbsp;<code>Python</code></summary>
 <br>
 
 | | |
